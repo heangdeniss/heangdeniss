@@ -34,13 +34,61 @@
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-6D28D9?style=for-the-badge&logo=chromadb&logoColor=white)
 ![Google%20Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 <br />
+## 🚀 Featured Projects
 
+  ### 1. [Credit Risk Analysis, Prediction & RAG Assistant](https://github.com/heangdeniss/creditAnalysisAsistantChatbot)
+  **`30k+ Loan Records`** · **`Basel Grades (A–F)`** · **`Full-Stack ML & RAG`**
 
-## Featured Projects
+  Engineered a full-stack credit-risk platform combining **CatBoost** and Neural Network default-probability classifiers with a conversational
+    **Llama 3.2** RAG agent. Features scenario simulation, SHAP-style explanations, semantic document retrieval in **ChromaDB**, and **Whisper**
+    speech-to-text behind a **FastAPI + React** interface.
+  `FastAPI` `React` `CatBoost` `LangChain` `ChromaDB` `Llama 3.2` `Scikit-learn`
 
-| Project | Description |
-|---|---|
-| **[Credit Risk Analysis, Prediction & RAG Assistant](https://github.com/heangdeniss/creditAnalysisAsistantChatbot)** | This project is a full-stack credit-risk assistant: a FastAPI backend combines RAG chat over Chroma/vector documents, Llama 3.2 inference, tabular ML credit scoring, scenario simulation, SHAP-style explanations, speech-to-text, ingestion, jobs, and observability, while a React/Vite frontend provides the chat, prediction, and risk dashboard UI. |
-| **[Lending Loan Club Data Analysis](https://github.com/heangdeniss/LendingLoanClubDataAnalysis.git)** | A data analytics and credit-risk modeling project that ingests and consolidates LendingClub loan data, performs exploratory analysis, cleaning, feature engineering, and visualization, then builds and evaluates predictive models to identify loan default risk and support data-driven lending decisions |
-| **[House Price Prediction](https://github.com/heangdeniss/housePridePredFloridaIn2025.git)** | A Florida house price prediction project that scrapes Redfin listing data, cleans and analyzes housing features like price, beds, baths, and square footage, then uses a neural network model in a Streamlit app to estimate house prices. |
-| **[AI Educational Chatbot](https://github.com/heangdeniss/AiEducationChatbot)** | This project is a teaching-agent chatbot web app with an Express/EJS frontend, PostgreSQL user/chat management, and a Flask RAG backend using Chroma/text documents to answer educational questions, with support for authentication, chat history, uploads, PDFs, images, and speech-to-text |
+    ---
+
+  ### 2. [Parking Lot Occupancy Detection — YOLOv11 vs. Faster R-CNN](https://github.com/heangdeniss/Computer_vision_parking_lot_Detection)
+  **`0.969 mAP50`** · **`44.4 FPS`** · **`0 Cross-Class Swaps`** · **`Dockerized`**
+
+  Trained and benchmarked **YOLOv11s** vs. **Faster R-CNN (ResNet50-FPN-v2)** on 620 annotated images (4,723 boxes) using identical greedy-IoU COCO
+    mAP evaluation. Delivered a **4.2× speedup** and **9.0× size reduction** with YOLOv11s, deployed in multi-stage CPU/GPU **Docker** containers with
+    **FastAPI** and decoupled **React 18** async streams.
+
+  `PyTorch` `YOLOv11` `Faster R-CNN` `FastAPI` `React 18` `OpenCV` `Docker`
+
+  ---
+
+  ### 3. [HMM Part-of-Speech Tagger & Text Segmentation](https://github.com/heangdeniss/HMM-Text_Segmentation) · [Live Demo
+  ↗](https://heangdeniss.github.io/HMM-Text_Segmentation/)
+    **`96.05% Accuracy`** · **`232k+ Tokens`** · **`First-Principles PGM`**
+
+  Formulated a **Hidden Markov Model** with log-space **Viterbi** decoding from first principles to prevent underflow on long sequences across the
+    Brown Corpus. Applied grid-search cross-validation for Laplace smoothing ($\alpha = 10^{-9}$) across 12 Universal POS categories.
+
+  `Python` `Probabilistic Graphical Models` `HMM` `Viterbi` `NLP` `NLTK`
+
+  ---
+
+  ### 4. [LendingClub Big Data Pipeline & Default Prediction](https://github.com/heangdeniss/LendingLoanClubDataAnalysis)
+  **`DuckDB Columnar Parquet`** · **`>70% Memory Reduction`** · **`ROC-AUC`**
+
+   Consolidated multi-CSV loan records into partitioned **Parquet** via **DuckDB** to eliminate notebook memory bottlenecks during EDA and feature
+    engineering. Tuned and benchmarked **XGBoost**, Random Forest, and **TensorFlow ANN** models with `RandomizedSearchCV`.
+    `DuckDB` `Python` `XGBoost` `TensorFlow` `Pandas` `NumPy` `hvPlot`
+    ---
+
+  ### 5. [Florida House Price Predictor — First-Principles Neural Network](https://github.com/heangdeniss/housePridePredFloridaIn) · [Live Demo    ↗](https://heangdeniss.github.io/housePridePredFloridaIn/)
+  **`6,635 Redfin Listings`** · **`77.92% Median Accuracy`** · **`Dual Deployment`**
+
+  Scraped and IQR-cleaned Florida real-estate listings to train a raw **PyTorch** 3-layer ReLU MLP (`3 → 5 → 5 → 1`) on z-score standardized
+    features. Serialized trained weights into static JS to power both a **Streamlit** app and a zero-dependency **GitHub Pages** estimator with
+    interactive SVG charts and what-if sensitivity analysis.
+    `PyTorch` `Streamlit` `BeautifulSoup` `Scikit-learn` `JavaScript` `GitHub Pages`
+    ---
+
+  ### 6. [AI Educational Chatbot](https://github.com/heangdeniss/AiEducationChatbot)
+  **`RAG Curriculum Assistant`** · **`PostgreSQL + Express + Flask`**
+
+  Led a 4-member team building a teaching-agent web app with an **Express/EJS** frontend, **PostgreSQL** schemas/triggers for auth and chat history,
+    and a **Flask + ChromaDB** RAG backend supporting Khmer literature retrieval, PDF/image uploads, and speech-to-text.
+    `Node.js` `Express.js` `Flask` `PostgreSQL` `LangChain` `ChromaDB`
+
