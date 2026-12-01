@@ -44,8 +44,6 @@
     speech-to-text behind a **FastAPI + React** interface.
   `FastAPI` `React` `CatBoost` `LangChain` `ChromaDB` `Llama 3.2` `Scikit-learn`
 
-    ---
-
   ### 2. [Parking Lot Occupancy Detection — YOLOv11 vs. Faster R-CNN](https://github.com/heangdeniss/Computer_vision_parking_lot_Detection)
   **`0.969 mAP50`** · **`44.4 FPS`** · **`0 Cross-Class Swaps`** · **`Dockerized`**
 
